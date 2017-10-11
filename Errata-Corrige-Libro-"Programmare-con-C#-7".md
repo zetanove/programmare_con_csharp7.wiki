@@ -5,7 +5,7 @@ Ringrazio tutti i lettori che hanno segnalato gli errori, o che mi hanno inviato
 
 
 ## Capitolo 4
-### pagina 175, paragrafo Operatori di Shift
+### pagina 196, paragrafo Operatori di Shift
 L'esempio di shift con << utilizza il tipo byte
 
 `byte i = 1; //0000 0001`
