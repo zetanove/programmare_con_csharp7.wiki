@@ -8,9 +8,8 @@ Ringrazio tutti i lettori che hanno segnalato gli errori, o che mi hanno inviato
 ### pagina 196, paragrafo Operatori di Shift
 L'esempio di shift con << utilizza il tipo byte
 
-`byte i = 1; //0000 0001`
-
-`byte shift = i<<3; //0000 1000`
+`byte i = 1;`
+`byte shift = i << 3;`
 
 ma provando a compilare restituisce un errore in quanto il risultato dell'operazione è un int.
 L'esempio corretto, riportato più avanti nel paragrafo, è con il tipo int al posto di byte:
