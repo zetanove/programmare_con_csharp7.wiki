@@ -21,7 +21,7 @@ int shift = i<<3;
 ## Capitolo 9
 ### pagina 390, paragrafo Classi Generiche
 
-L'esempio di classe Lista<T> all'interno usa il nome di campo elements, ma nel costruttore viene inizializzato il campo array. La classe corretta è quindi:
+L'esempio di classe Lista<T> utilizza il nome di campo **elements**, ma nel costruttore viene inizializzato il campo **array**. La classe corretta è quindi:
 
 ----
 public class Lista<T>
