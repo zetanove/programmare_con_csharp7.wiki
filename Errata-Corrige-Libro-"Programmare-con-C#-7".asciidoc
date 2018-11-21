@@ -22,8 +22,9 @@ int shift = i<<3;
 ### pagina 390, paragrafo Classi Generiche
 
 L'esempio di classe Lista<T> all'interno usa il nome di campo elements, ma nel costruttore viene inizializzato il campo array. La classe corretta è quindi:
-+
-+public class Lista<T>
+
+----
+public class Lista<T>
 {
    private T[] array;
    public Lista(int len)
@@ -31,3 +32,4 @@ L'esempio di classe Lista<T> all'interno usa il nome di campo elements, ma nel c
       array=new T[len];
    }
 }
+----
