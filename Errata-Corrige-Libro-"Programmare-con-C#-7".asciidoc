@@ -32,3 +32,17 @@ public class Lista<T>
    }
 }
 ----
+
+## Capitolo 12
+### pagina 567, paragrafo Esecuzione di metodi asincroni
+
+Il risultato dell'esempio di esecuzione del Main, riportato nella pagina, è errato. Il risultato corretto è il seguente:
+
+----
+before
+before await
+after
+start task
+end task
+after await
+----
