@@ -17,6 +17,10 @@ int i = 1;
 int shift = i<<3;
 ----
 
+## Capitolo 8
+### pagina 382, domanda 6
+La domanda inizia con _Se obj è null_, ma quella corretta è _Se name è null_
+
 ## Capitolo 9
 ### pagina 390, paragrafo Classi Generiche
 
