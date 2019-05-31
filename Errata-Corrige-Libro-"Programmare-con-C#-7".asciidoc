@@ -37,6 +37,10 @@ public class Lista<T>
 }
 ----
 
+## Capitolo 11
+### pagina 497, domanda 5
+La domanda si riferisce al metodo _myButton_Click_, ma il nome corretto è _button1_Click_
+
 ## Capitolo 12
 ### pagina 567, paragrafo Esecuzione di metodi asincroni
 
