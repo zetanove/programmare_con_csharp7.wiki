@@ -41,6 +41,14 @@ public class Lista<T>
 ### pagina 497, domanda 5
 La domanda si riferisce al metodo _myButton_Click_, ma il nome corretto è _button1_Click_
 
+### pagina 538, domanda 8
+IL codice della domanda è errato e va scritto invece nel seguente modo;
+---
+var query=from g in giorni
+where g.Length== giorni.Max(g.Length)
+select g;
+---
+
 ## Capitolo 12
 ### pagina 567, paragrafo Esecuzione di metodi asincroni
 
