@@ -50,6 +50,7 @@ where giorno.Length == giorni.Max(g=>g.Length)
 select giorno;
 ----
 
+
 ## Capitolo 12
 ### pagina 567, paragrafo Esecuzione di metodi asincroni
 
