@@ -67,7 +67,7 @@ after await
 
 
 ## Appendice A
-### pagina 567, paragrafo Costruzione di stringhe
+### pagina 810, paragrafo Costruzione di stringhe
 
 Nell'esempio seguente, l'istruzione non ha i doppi apici finali e non è chiusa dal punto e virgola:
 
