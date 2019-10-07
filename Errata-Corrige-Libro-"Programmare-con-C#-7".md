@@ -71,8 +71,12 @@ after await
 
 Nell'esempio seguente, l'istruzione non ha i doppi apici finali e non è chiusa dal punto e virgola:
 
-+string str=@"""Questa stringa è fra doppi apici" // "Questa stringa è fra doppi apici"+
+---- 
+string str=@"""Questa stringa è fra doppi apici" // "Questa stringa è fra doppi apici"
+---- 
 
 L'esempio corretto è
 
-+string str=@"""Questa stringa è fra doppi apici"""; // "Questa stringa è fra doppi apici"+
+---- 
+string str=@"""Questa stringa è fra doppi apici"""; // "Questa stringa è fra doppi apici"
+---- 
